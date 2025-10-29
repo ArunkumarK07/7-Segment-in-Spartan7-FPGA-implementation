@@ -104,7 +104,8 @@ set_property -dict { PACKAGE_PIN A8 IOSTANDARD LVCMOS33 } [get_ports {an[3]}]
 ```
 ## FPGA Implementation Output
 
-<img width="782" height="540" alt="image" src="https://github.com/user-attachments/assets/6d549830-34b0-4916-9370-fc680e71f881" />
+![WhatsApp Image 2025-10-29 at 10 13 05_cb662567](https://github.com/user-attachments/assets/8fefece0-47dd-4b46-b296-0db4551f68b5)
+
 
 
 ---
