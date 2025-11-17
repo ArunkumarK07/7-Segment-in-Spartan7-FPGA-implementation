@@ -9,7 +9,7 @@ To design and simulate a Verilog HDL seven-segment display driver that converts 
 
 ## Procedure  
 
-## 1. Launch Vivado 2023.1
+## 1. Launch Vivado 2023.1  
 - Open Vivado 2023.1 and create a new project.
 - Select **RTL Project** and enable **Do not specify sources at this time**.
 
